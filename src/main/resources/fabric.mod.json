@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "gta5phone",
+  "version": "${version}",
+  "name": "GTA 5 Phone",
+  "description": "Внутриигровой смартфон в стиле GTA 5 (iFruit) для Minecraft 1.21.1. Открывается на Caps Lock, работает полностью на клиенте.",
+  "authors": [
+    "SBRM13"
+  ],
+  "license": "MIT",
+  "icon": "assets/gta5phone/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.gta5phone.Gta5PhoneClient"
+    ]
+  },
+  "mixins": [
+    "gta5phone.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
